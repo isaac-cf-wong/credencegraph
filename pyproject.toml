@@ -30,11 +30,11 @@ dev = [
   "mutmut>=3.10.0",
   "zizmor>=1.33.1",
   "jsonschema>=4.26.0",
-  "hypothesis>=6.177.3",
+  "hypothesis>=6.178.0",
   "pylatexenc>=2.11",
   "pypdfium2>=5.16.0",
 ]
-docs = ["zensical>=0.1.7", "mkdocstrings-python>=2.0.12"]
+docs = ["zensical>=0.1.8", "mkdocstrings-python>=2.0.12"]
 build = ["hatch>=1.18.2"]
 release = ["git-cliff>=2.14.2"]
 
