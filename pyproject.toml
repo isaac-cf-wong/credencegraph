@@ -31,7 +31,7 @@ dev = [
   "zizmor>=1.33.1",
   "jsonschema>=4.26.0",
   "hypothesis>=6.179.0",
-  "pylatexenc>=2.11",
+  "pylatexenc>=2.12",
   "pypdfium2>=5.16.1",
 ]
 docs = ["zensical>=0.1.8", "mkdocstrings-python>=2.0.12"]
