@@ -282,7 +282,7 @@ release = [
 
 [package.metadata]
 requires-dist = [
-    { name = "numpy", specifier = ">=2.2" },
+    { name = "numpy", specifier = ">=2.3.0" },
     { name = "pylatexenc", marker = "extra == 'ingest'", specifier = ">=2.10" },
     { name = "pypdfium2", marker = "extra == 'ingest'", specifier = ">=5.14" },
     { name = "typer", specifier = ">=0.26.8" },
